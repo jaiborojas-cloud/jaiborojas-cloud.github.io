@@ -7,7 +7,7 @@ nav a{margin-right:1rem}h1{margin-bottom:.2rem}small{color:#666}</style></head><
 <ul>
 <li><b>Quién la usa:</b> solo el dueño de los canales. Tlacuilo no ofrece cuentas ni servicios a otras personas.</li>
 <li><b>Qué datos usa:</b> los permisos que el dueño autoriza en TikTok (<code>user.info.basic</code>,
-<code>video.upload</code>) y en YouTube (<code>youtube.upload</code>) para subir sus propios videos, y el
+<code>video.upload</code>) y en YouTube (<code>youtube.upload</code>, <code>youtube.force-ssl</code>) para subir sus propios videos y sus subtítulos, y el
 identificador de su cuenta. No lee mensajes, seguidores ni datos de otras personas.</li>
 <li><b>Dónde se guardan:</b> los tokens de acceso se guardan en la computadora del dueño o en su Azure Key Vault. No se
 venden ni se comparten con nadie.</li>
@@ -16,12 +16,26 @@ venden ni se comparten con nadie.</li>
 <li>Tlacuilo usa los Servicios de API de YouTube; consulta también la
 <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</li>
 </ul>
+<h2>Servicios de API de YouTube</h2>
+<ul>
+<li><b>Para qué:</b> subir los videos propios del dueño a su canal (<code>videos.insert</code>), agregarles los
+subtítulos en español (<code>captions.insert</code>) y confirmar a qué canal está conectado antes de subir
+(<code>channels.list</code>). Permisos: <code>youtube.upload</code> y <code>youtube.force-ssl</code>.</li>
+<li><b>Qué se guarda:</b> solo el token de OAuth, en la computadora del dueño. No se guardan videos, comentarios,
+estadísticas ni datos de otros canales o usuarios.</li>
+<li><b>Revocar el acceso:</b> en cualquier momento desde la
+<a href="https://security.google.com/settings/security/permissions">página de permisos de la cuenta de Google</a>.</li>
+<li><b>Borrado:</b> al revocar el acceso, o a petición escrita a jaiborojas@gmail.com, el token se borra de inmediato;
+Tlacuilo no conserva ningún otro dato obtenido de la API.</li>
+<li>Al usar Tlacuilo aceptas los <a href="https://www.youtube.com/t/terms">Términos de servicio de YouTube</a>, y tus
+datos se tratan también según la <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</li>
+</ul>
 <hr>
 <h2 lang="en">Privacy Policy</h2>
 <ul lang="en">
 <li><b>Who uses it:</b> only the owner of the channels. Tlacuilo does not offer accounts or services to anyone else.</li>
 <li><b>Data used:</b> the permissions the owner grants on TikTok (<code>user.info.basic</code>, <code>video.upload</code>)
-and YouTube (<code>youtube.upload</code>) to upload his own videos, plus his account identifier. It does not read
+and YouTube (<code>youtube.upload</code>, <code>youtube.force-ssl</code>) to upload his own videos and their captions, plus his account identifier. It does not read
 messages, followers or anyone else's data.</li>
 <li><b>Storage:</b> access tokens are stored on the owner's computer or in his Azure Key Vault. They are never sold or
 shared.</li>
@@ -30,5 +44,20 @@ apps), and delete the stored tokens.</li>
 <li>Tlacuilo uses YouTube API Services; see also the <a href="https://policies.google.com/privacy">Google Privacy
 Policy</a>.</li>
 </ul>
-<hr><small>Contacto / Contact: jaiborojas@gmail.com · Actualizado / Updated: 2026-12-07</small>
+<h2 lang="en">YouTube API Services</h2>
+<ul lang="en">
+<li><b>Purpose:</b> upload the owner's own videos to his channel (<code>videos.insert</code>), add their Spanish
+captions (<code>captions.insert</code>) and confirm which channel is connected before uploading
+(<code>channels.list</code>). Scopes: <code>youtube.upload</code> and <code>youtube.force-ssl</code>.</li>
+<li><b>What is stored:</b> only the OAuth token, on the owner's computer. No videos, comments, statistics or data from
+other channels or users are stored.</li>
+<li><b>Revoking access:</b> at any time from the
+<a href="https://security.google.com/settings/security/permissions">Google Account permissions page</a>.</li>
+<li><b>Deletion:</b> when access is revoked, or on written request to jaiborojas@gmail.com, the token is deleted
+immediately; Tlacuilo keeps no other data obtained from the API.</li>
+<li>By using Tlacuilo you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of
+Service</a>, and your data is also handled under the <a href="https://policies.google.com/privacy">Google Privacy
+Policy</a>.</li>
+</ul>
+<hr><small>Contacto / Contact: jaiborojas@gmail.com · Actualizado / Updated: 2026-12-14</small>
 </body></html>
